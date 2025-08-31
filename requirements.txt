@@ -1,0 +1,7 @@
+Flask==2.3.2
+Flask-Login==0.6.2
+python-dotenv==1.0.0
+openai==1.3.7
+requests==2.31.0
+pymysql==1.1.0       # instead of Flask-MySQLdb
+gunicorn==21.2.0     # only for deployment (Linux)

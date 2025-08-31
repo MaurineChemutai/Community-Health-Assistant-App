@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Welcome, {{ user.username }}</h3>
+<p>Total symptom checks: {{ user.check_count }}</p>
+
+{% if user.check_count == 0 %}
+  <p>🎉 First time is free! Start below.</p>
+{% else %}
+  <p>💳 Please make a payment to continue.</p>
+{% endif %}
+
+<a href="{{ url_for('symptom') }}" class="btn">Check Symptoms</a>
+{% endblock %}

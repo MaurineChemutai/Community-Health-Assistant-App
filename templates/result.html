@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Possible Conditions</h3>
+<ul>
+  {% for condition in conditions %}
+    <li>{{ condition }}</li>
+  {% endfor %}
+</ul>
+
+<h3>Suggested Prescription</h3>
+<p>{{ prescription }}</p>
+
+<a href="{{ url_for('dashboard') }}" class="btn">Back to Dashboard</a>
+{% endblock %}

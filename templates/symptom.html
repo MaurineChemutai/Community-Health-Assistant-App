@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Enter Your Symptoms</h3>
+<form method="POST">
+  <textarea name="symptoms" placeholder="e.g., fever, headache, fatigue" required></textarea>
+  <button type="submit">Submit</button>
+</form>
+{% endblock %}
